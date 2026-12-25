@@ -466,6 +466,8 @@ func _rebuild_menu() -> void:
 	actions.add_theme_constant_override("v_separation", 8)
 	body.add_child(actions)
 	for key in ["SETTINGS", "ENTER_ROOM", "QUIT"]:
+		if key == "QUIT" and OS.has_feature("web"):
+			continue # 브라우저에서는 게임이 탭을 닫을 수 없어 종료하면 멈춘 화면만 남는다.
 		var callback: Callable = show_settings if key == "SETTINGS" else (return_to_room if key == "ENTER_ROOM" else func(): quit_requested.emit())
 		var button := _button(key, callback)
 		menu_box.remove_child(button)

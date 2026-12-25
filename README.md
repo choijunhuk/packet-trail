@@ -2,6 +2,8 @@
 
 [GitHub 저장소](https://github.com/choijunhuk/packet-trail) · 프로젝트 ID `packet-trail` · 비공개
 
+**▶ 브라우저에서 바로 하기: https://choijunhuk.github.io/packet-trail/** (첫 실행에 약 100MB를 받습니다. 저장은 그 브라우저에 남습니다)
+
 **심야의 의뢰를 따라 서버에 들어가 자료를 회수하고, 여러 터미널·해킹 도구·가상 브라우저로 감춰진 네트워크와 인물의 진실을 찾아가는 설치형 해킹 시뮬레이터.**
 
 스토리 속에서 도구를 배우고 이전 기술을 조합한다. 소개된 방법을 쓰지 않아도 목표와 제약을 만족하면 진행한다. 제작 권고는 Godot 4+GDScript, 최종 형태는 작은3D 작업실+전체 화면 가상 OS다.
